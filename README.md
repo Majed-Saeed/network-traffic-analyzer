@@ -63,6 +63,14 @@ DNS Queries:
 
 ---
 
+▶️ How to Use
+Capture traffic using Wireshark
+Save file as .pcap or .pcapng
+Run the script:
+python analyzer.py
+Enter file name:
+test.pcapng
+
 ## ⚠️ Privacy Note
 
 PCAP files are NOT included in this repository to protect privacy and sensitive data.
